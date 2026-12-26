@@ -1,30 +1,19 @@
-# 👋 Hi, I'm Kristianto
+# Hi, I'm Kristianto (S.Sn.)
 
-I'm a **self-taught web developer** specializing in **Next.js**, and a **mobile app developer** using **React Native**. Passionate about building clean, efficient, and user-friendly interfaces — whether it's for the web or mobile platforms.
+Video Editor, Motion Designer & Creative Technologist based in Indonesia. Television & Film graduate (Cum Laude, Institut Seni Indonesia Padang Panjang) working across narrative video editing, color grading, sound design, motion explainers, and interactive web builds.
 
----
+## What I Work On
+- Video editing, pacing, S-Log3 color grading, and sound design (DaVinci Resolve, Premiere Pro, After Effects)
+- Code-driven motion graphics and interactive showcases (Remotion, Canvas 2D, Three.js, WebGL2)
+- Full-stack web and cross-platform apps (Next.js, React, TypeScript, React Native)
 
-### 🧠 What I Do
-- ⚛️ Frontend development with **Next.js**
-- 📱 Cross-platform mobile apps using **React Native**
-- 🔧 Always learning, always building
+## Selected Projects
+- [bykristianto](https://github.com/SakamotoSan7/bykristianto) - Official portfolio & streaming video showcase ([bykristianto.my.id](https://bykristianto.my.id))
+- [igniter](https://github.com/SakamotoSan7/igniter) - Startup pitching and collaboration platform (Next.js 15, Sanity CMS)
+- [pixora-app](https://github.com/SakamotoSan7/pixora-app) - Cross-platform movie discovery app (React Native, Expo, Appwrite)
+- [shelfy](https://github.com/SakamotoSan7/shelfy) - University library book borrowing management web app (Next.js 15)
 
----
-
-### 📫 Contact Me
-I'm open to **job opportunities** and **collaborative projects**. If you're working on something exciting — let's talk!
-
-- 📧 Email: [inikristiantoitu@gmail.com](mailto:inikristiantoitu@gmail.com)  
-- 💼 LinkedIn: [Kristianto](https://www.linkedin.com/in/kristianto-9117)  
-- 🖥 GitHub: [SakamotoSan7](https://github.com/SakamotoSan7)
-
----
-
-### 🔍 Currently Exploring
-- 🚀 Performance optimization in React/Next.js
-- 📦 Modular and scalable code architecture
-- 🌍 Bringing impactful ideas to life through code
-
----
-
-Thanks for visiting my profile! 🙌
+## Links
+- Portfolio: [bykristianto.my.id](https://bykristianto.my.id)
+- LinkedIn: [linkedin.com/in/kristianto-too](https://www.linkedin.com/in/kristianto-too)
+- Email: [kristianto.too@gmail.com](mailto:kristianto.too@gmail.com)
